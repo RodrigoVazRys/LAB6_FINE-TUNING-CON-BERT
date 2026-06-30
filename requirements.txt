@@ -1,0 +1,7 @@
+transformers
+sentence-transformers
+datasets
+seqeval
+accelerate
+torch
+scikit-learn
